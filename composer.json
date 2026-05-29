@@ -1,0 +1,6 @@
+{
+    "require": {
+        "php-webdriver/webdriver": "^1.16",
+        "phpmailer/phpmailer": "^7.0"
+    }
+}

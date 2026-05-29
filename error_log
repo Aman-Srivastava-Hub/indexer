@@ -1,0 +1,73 @@
+[18-Feb-2026 10:17:42 America/Chicago] PHP Warning:  require_once(config.php): Failed to open stream: No such file or directory in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:17:42 America/Chicago] PHP Fatal error:  Uncaught Error: Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/easyai/public_html/register.php:2
+Stack trace:
+#0 {main}
+  thrown in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:17:50 America/Chicago] PHP Warning:  require_once(config.php): Failed to open stream: No such file or directory in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:17:50 America/Chicago] PHP Fatal error:  Uncaught Error: Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/easyai/public_html/register.php:2
+Stack trace:
+#0 {main}
+  thrown in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:20:03 America/Chicago] PHP Warning:  require_once(config.php): Failed to open stream: No such file or directory in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:20:03 America/Chicago] PHP Fatal error:  Uncaught Error: Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/easyai/public_html/register.php:2
+Stack trace:
+#0 {main}
+  thrown in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:20:11 America/Chicago] PHP Warning:  require_once(config.php): Failed to open stream: No such file or directory in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:20:11 America/Chicago] PHP Fatal error:  Uncaught Error: Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/easyai/public_html/register.php:2
+Stack trace:
+#0 {main}
+  thrown in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:24:12 America/Chicago] PHP Warning:  require_once(config.php): Failed to open stream: No such file or directory in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:24:12 America/Chicago] PHP Fatal error:  Uncaught Error: Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/easyai/public_html/register.php:2
+Stack trace:
+#0 {main}
+  thrown in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:26:30 America/Chicago] PHP Warning:  require_once(config.php): failed to open stream: No such file or directory in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:26:30 America/Chicago] PHP Fatal error:  require_once(): Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:27:43 America/Chicago] PHP Warning:  require_once(config.php): failed to open stream: No such file or directory in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:27:43 America/Chicago] PHP Fatal error:  require_once(): Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:28:32 America/Chicago] PHP Warning:  require_once(config.php): failed to open stream: No such file or directory in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:28:32 America/Chicago] PHP Fatal error:  require_once(): Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:28:46 America/Chicago] PHP Warning:  require_once(config.php): failed to open stream: No such file or directory in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:28:46 America/Chicago] PHP Fatal error:  require_once(): Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php56/root/usr/share/pear') in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:29:55 America/Chicago] PHP Warning:  require_once(config.php): failed to open stream: No such file or directory in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:29:55 America/Chicago] PHP Fatal error:  require_once(): Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php56/root/usr/share/pear') in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:33:14 America/Chicago] PHP Warning:  require_once(config.php): failed to open stream: No such file or directory in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:33:14 America/Chicago] PHP Fatal error:  require_once(): Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php56/root/usr/share/pear') in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:33:52 America/Chicago] PHP Warning:  require_once(config.php): failed to open stream: No such file or directory in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:33:52 America/Chicago] PHP Fatal error:  require_once(): Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php56/root/usr/share/pear') in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:33:53 America/Chicago] PHP Warning:  require_once(config.php): failed to open stream: No such file or directory in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:33:53 America/Chicago] PHP Fatal error:  require_once(): Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php56/root/usr/share/pear') in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:33:55 America/Chicago] PHP Warning:  require_once(config.php): failed to open stream: No such file or directory in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:33:55 America/Chicago] PHP Fatal error:  require_once(): Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php56/root/usr/share/pear') in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:34:16 America/Chicago] PHP Warning:  require_once(config.php): failed to open stream: No such file or directory in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:34:16 America/Chicago] PHP Fatal error:  require_once(): Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php56/root/usr/share/pear') in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:35:02 America/Chicago] PHP Warning:  require_once(config.php): failed to open stream: No such file or directory in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:35:02 America/Chicago] PHP Fatal error:  require_once(): Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:35:30 America/Chicago] PHP Warning:  require_once(config.php): failed to open stream: No such file or directory in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:35:30 America/Chicago] PHP Fatal error:  require_once(): Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:38:09 America/Chicago] PHP Warning:  require_once(config.php): failed to open stream: No such file or directory in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:38:09 America/Chicago] PHP Fatal error:  require_once(): Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home2/easyai/public_html/register.php on line 2
+[18-Feb-2026 10:38:15 America/Chicago] PHP Warning:  require_once(config.php): failed to open stream: No such file or directory in /home2/easyai/public_html/dashboard.php on line 2
+[18-Feb-2026 10:38:15 America/Chicago] PHP Fatal error:  require_once(): Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home2/easyai/public_html/dashboard.php on line 2
+[18-Feb-2026 10:56:21 America/Chicago] PHP Warning:  mysqli::__construct(): (HY000/1044): Access denied for user 'easyai_indexer'@'localhost' to database 'easyai_indexer' in /home2/easyai/public_html/config.php on line 10
+[18-Feb-2026 10:56:29 America/Chicago] PHP Warning:  mysqli::__construct(): (HY000/1044): Access denied for user 'easyai_indexer'@'localhost' to database 'easyai_indexer' in /home2/easyai/public_html/config.php on line 10
+[18-Feb-2026 10:58:16 America/Chicago] PHP Warning:  mysqli::__construct(): (HY000/1044): Access denied for user 'easyai_indexer'@'localhost' to database 'easyai_indexer' in /home2/easyai/public_html/config.php on line 10
+[18-Feb-2026 10:58:54 America/Chicago] PHP Warning:  mysqli::__construct(): (HY000/1044): Access denied for user 'easyai_indexer'@'localhost' to database 'easyai_indexer' in /home2/easyai/public_html/config.php on line 10
+[18-Feb-2026 10:58:55 America/Chicago] PHP Warning:  mysqli::__construct(): (HY000/1044): Access denied for user 'easyai_indexer'@'localhost' to database 'easyai_indexer' in /home2/easyai/public_html/config.php on line 10
+[18-Feb-2026 10:59:05 America/Chicago] PHP Warning:  mysqli::__construct(): (HY000/1044): Access denied for user 'easyai_indexer'@'localhost' to database 'easyai_indexer' in /home2/easyai/public_html/config.php on line 10
+[18-Feb-2026 10:59:09 America/Chicago] PHP Warning:  mysqli::__construct(): (HY000/1044): Access denied for user 'easyai_indexer'@'localhost' to database 'easyai_indexer' in /home2/easyai/public_html/config.php on line 10
+[18-Feb-2026 11:01:07 America/Chicago] PHP Warning:  mysqli::__construct(): (HY000/1044): Access denied for user 'easyai_indexer'@'localhost' to database 'easyai_indexer' in /home2/easyai/public_html/config.php on line 10
+[18-Feb-2026 11:06:17 America/Chicago] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home2/easyai/public_html/register.php:21
+Stack trace:
+#0 {main}
+  thrown in /home2/easyai/public_html/register.php on line 21
+[18-Feb-2026 11:08:45 America/Chicago] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home2/easyai/public_html/register.php:21
+Stack trace:
+#0 {main}
+  thrown in /home2/easyai/public_html/register.php on line 21
+[18-Feb-2026 22:40:34 America/Chicago] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home2/easyai/public_html/register.php:21
+Stack trace:
+#0 {main}
+  thrown in /home2/easyai/public_html/register.php on line 21
